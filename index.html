@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>動画ページ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="text-align:center;">
+
+<h2>動画をタップ</h2>
+
+<video onclick="openAd()" style="width:100%; max-width:500px;" controls>
+  <source src="https://res.cloudinary.com/dgj5okmzx/video/upload/v1774328301/796021073.200063_q9xrzl.mp4" type="video/mp4">
+</video>
+
+<script>
+let opened = false;
+
+function openAd(){
+  if (!opened) {
+    window.open("https://lite.tiktok.com/t/ZS9RuGjnChoWa-IOGn5/", "_blank");
+    opened = true;
+  }
+}
+</script>
+
+</body>
+</html>
